@@ -10,7 +10,6 @@ portfolio/
 ├── styles.css   → diseño y animaciones
 ├── script.js    → lógica (pinta el contenido, animaciones, filtros)
 ├── data.js      → TU CONTENIDO en español e inglés (lo único que tienes que editar)
-└── cv.pdf       → añade aquí tu CV (opcional)
 ```
 
 ## Personalizar
@@ -38,23 +37,6 @@ python3 -m http.server 8000
 ```
 
 (En VS Code también vale la extensión *Live Server*.)
-
-## Publicarlo gratis en GitHub Pages
-
-1. Crea un repositorio llamado **`tu-usuario.github.io`** (con tu usuario real).
-2. Sube estos archivos a la rama `main`:
-   ```bash
-   git init
-   git add .
-   git commit -m "Portfolio inicial"
-   git branch -M main
-   git remote add origin https://github.com/tu-usuario/tu-usuario.github.io.git
-   git push -u origin main
-   ```
-3. En el repo: **Settings → Pages → Source: Deploy from a branch → `main` / root**.
-4. En un par de minutos estará en `https://tu-usuario.github.io`.
-
-Alternativas igual de sencillas: arrastrar la carpeta a [Netlify Drop](https://app.netlify.com/drop) o importar el repo en Vercel.
 
 ## Animaciones incluidas
 

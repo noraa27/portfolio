@@ -7,8 +7,8 @@ window.PORTFOLIO = {
   name: "Nora",
   navName: "", // nombre que sale arriba a la izquierda con el punto (vacío = primer nombre de "name")
   roles: {
-    es: ["Backend Developer", "Java & Spring Boot", "Ingeniera de Software"],
-    en: ["Backend Developer", "Java & Spring Boot", "Software Engineer"],
+    es: ["Backend Developer", "Java & Spring Boot", "Ingeniera de Software", "Creadora de APIs"],
+    en: ["Backend Developer", "Java & Spring Boot", "Software Engineer", "API Builder"],
   },
   location: { es: "Madrid, España", en: "Madrid, Spain" },
   available: true, // muestra el indicador "Disponible para nuevos retos"
@@ -19,59 +19,61 @@ window.PORTFOLIO = {
   about: {
     es: [
       "Soy desarrolladora de software especializada en backend. Trabajo sobre todo con Java y Spring Boot, diseñando microservicios, APIs REST y modelos de datos sobre PostgreSQL.",
-      "Me importa el código que se puede mantener. Fuera del teclado, viajo todo lo que puedo.",
+      "Me importa el código que se puede mantener: tests de verdad, métricas de calidad en Sonar y arquitectura clara. Fuera del teclado, viajo todo lo que puedo.",
     ],
     en: [
       "I'm a software developer specialised in backend. I mostly work with Java and Spring Boot, designing microservices, REST APIs and data models on PostgreSQL.",
-      "I care about maintainable code. Away from the keyboard, I travel as much as I can.",
+      "I care about maintainable code: real tests, quality metrics in Sonar and clear architecture. Away from the keyboard, I travel as much as I can.",
     ],
   },
-  email: "noraaa2706@gmail.com",
+  email: "tu.email@ejemplo.com",
   links: {
-    github: "https://github.com/noraa27",
-    linkedin: "https://www.linkedin.com/in/nora-itafti-rivas/",
+    github: "https://github.com/tu-usuario",
+    linkedin: "https://www.linkedin.com/in/tu-usuario",
     cv: "cv.pdf", // o { es: "cv.pdf", en: "cv-en.pdf" } si tienes un CV en cada idioma
   },
 
   stats: [
-    { value: 3, suffix: "+", label: { es: "años programando", en: "years coding" } }
+    { value: 3, suffix: "+", label: { es: "años programando", en: "years coding" } },
+    { value: 12, suffix: "", label: { es: "proyectos entregados", en: "projects delivered" } },
+    { value: 85, suffix: "%", label: { es: "cobertura media de tests", en: "average test coverage" } },
   ],
 
   stack: [
     { group: { es: "Lenguajes", en: "Languages" }, items: ["Java", "SQL", "JavaScript", "TypeScript", "Python"] },
-    { group: "Backend", items: ["Spring Boot", "REST APIs", "Microservices"] },
-    { group: { es: "Datos", en: "Data" }, items: ["PostgreSQL", "MySQL", ] },
-    { group: { es: "Calidad y DevOps", en: "Quality & DevOps" }, items: ["Docker", "Git", "CI/CD"] },
+    { group: "Backend", items: ["Spring Boot", "Spring Data JPA", "Hibernate", "REST APIs", "Microservices"] },
+    { group: { es: "Datos", en: "Data" }, items: ["PostgreSQL", "H2", "MySQL", "Redis"] },
+    { group: { es: "Calidad y DevOps", en: "Quality & DevOps" }, items: ["JUnit 5", "Mockito", "SonarQube", "Docker", "Git", "CI/CD"] },
   ],
 
   experience: [
     {
-      role: "Software Engineer",
-      company: { es: "Accenture", en: "Accenture" },
-      period: { es: "Apr 2024 — Actualidad", en: "2024 — Present" },
+      role: "Backend Developer",
+      company: { es: "Empresa Actual", en: "Current Company" },
+      period: { es: "2024 — Actualidad", en: "2024 — Present" },
       description: {
-        es: "Desarrollo de microservicios en Spring Boot con PostgreSQL. Diseño de componentes de correlación de datos.",
+        es: "Desarrollo de microservicios en Spring Boot con PostgreSQL. Diseño de componentes de correlación de datos y suites de pruebas de integración con H2 para cumplir los umbrales de calidad en Sonar.",
         en: "Building Spring Boot microservices with PostgreSQL. Designing data-correlation components and H2 integration test suites to meet Sonar quality gates.",
       },
-      tech: ["Java", "Spring Boot", "PostgreSQL", "Kafka", "ElasticSearch", "Bash", "Kibana", "Logstash", "AWS Services", "Angular", "HTML", "CSS", "Typescript", "Git"],
+      tech: ["Java", "Spring Boot", "PostgreSQL", "H2", "SonarQube"],
     },
     {
       role: "Junior Developer",
-      company: { es: "Nucleoo", en: "Nucleoo" },
-      period: "Feb 2023 — Aug 2023",
+      company: { es: "Empresa Anterior", en: "Previous Company" },
+      period: "2022 — 2024",
       description: {
-        es: "Desarrollo de APIs REST e interfaz de usuario con Angular",
-        en: "Developing REST APIs and user interface using Angular",
+        es: "Mantenimiento y evolución de APIs REST, migraciones de base de datos y automatización de despliegues.",
+        en: "Maintaining and evolving REST APIs, database migrations and deployment automation.",
       },
-      tech: ["Python", "REST", "SQLAlchemy", "Angular", "HTML", "CSS", "Typescript", "CI/CD", "Sonar", "Git"],
+      tech: ["Java", "REST", "MySQL", "Docker"],
     },
     {
       role: { es: "Formación", en: "Education" },
-      company: { es: "Grado en  Ingeniería Informática", en: "Computer Science Engineering Bachelor Degree" },
-      period: "2017 — 2023",
+      company: { es: "Grado / Ciclo en Informática", en: "Computer Science Degree" },
+      period: "2018 — 2022",
       description: {
-        es: "Universidad de Granada",
-        en: "University of Granada",
+        es: "Describe aquí tu formación, bootcamp o certificaciones.",
+        en: "Describe your education, bootcamp or certifications here.",
       },
       tech: [],
     },
@@ -79,49 +81,27 @@ window.PORTFOLIO = {
 
   projects: [
     {
-      title: { es: "Proyecto destacado", en: "Featured project" },
+      title: { es: "Chatbot de captación para gestoría", en: "Lead-capture chatbot for an accounting firm" },
       description: {
-        es: "Microservicio que procesa y correlaciona eventos en tiempo real. Explica en una o dos frases el problema, tu solución y el resultado.",
-        en: "Microservice that processes and correlates events in real time. Explain the problem, your solution and the result in one or two sentences.",
+        es: "Chatbot para una gestoría online que capta y filtra clientes: explica las tarifas de forma clara (con recargo por urgencia), no resuelve consultas gratis y permite reservar cita por videollamada desde un calendario dentro del propio chat. Cada reserva se notifica a la gestoría por correo.",
+        en: "Chatbot for an online accounting firm that captures and qualifies leads: it explains pricing clearly (including an urgency surcharge), doesn't give free advice, and lets clients book a video-call appointment from a calendar inside the chat. Each booking is emailed to the firm.",
       },
-      tags: ["Java", "Spring Boot", "PostgreSQL"],
-      category: "Backend",
-      repo: "https://github.com/tu-usuario/proyecto-1",
-      demo: "",
+      tags: ["Chatbot"], // añade aquí las tecnologías que usa (p. ej. "JavaScript", "Node.js"...)
+      category: "Full Stack",
+      repo: "", // enlace al repo si es público, p. ej. "https://github.com/noraa27/chatbot-gestoria"
+      demo: "", // enlace a la web donde esté alojado
       featured: true,
     },
     {
-      title: { es: "API de reservas", en: "Booking API" },
+      title: { es: "App de turnos y vacaciones", en: "Shift & holiday management app" },
       description: {
-        es: "API REST documentada con OpenAPI, autenticación JWT y tests de integración.",
-        en: "REST API documented with OpenAPI, JWT authentication and integration tests.",
+        es: "Aplicación web para gestionar los turnos de trabajo y las solicitudes de vacaciones de un equipo. Frontend en Angular con componentes de Angular Material y backend en Python.",
+        en: "Web app to manage a team's work shifts and holiday requests. Angular frontend with Angular Material components and a Python backend.",
       },
-      tags: ["Spring Boot", "JWT", "OpenAPI"],
-      category: "Backend",
-      repo: "https://github.com/tu-usuario/proyecto-2",
-      demo: "",
-    },
-    {
-      title: { es: "Dashboard web", en: "Web dashboard" },
-      description: {
-        es: "Panel para visualizar métricas consumiendo una API propia.",
-        en: "Dashboard that visualises metrics from a custom API.",
-      },
-      tags: ["JavaScript", "Chart.js"],
-      category: "Frontend",
-      repo: "https://github.com/tu-usuario/proyecto-3",
-      demo: "https://tu-usuario.github.io/proyecto-3",
-    },
-    {
-      title: { es: "Herramienta CLI", en: "CLI tool" },
-      description: {
-        es: "Utilidad de línea de comandos para automatizar una tarea repetitiva.",
-        en: "Command-line utility that automates a repetitive task.",
-      },
-      tags: ["Python", "CLI"],
-      category: { es: "Herramientas", en: "Tools" },
-      repo: "https://github.com/tu-usuario/proyecto-4",
-      demo: "",
+      tags: ["Angular", "TypeScript", "Angular Material", "Python"],
+      category: "Full Stack",
+      repo: "", // p. ej. "https://github.com/noraa27/app-turnos"
+      demo: "", // enlace al hosting cuando la publiques
     },
   ],
 };

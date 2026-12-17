@@ -71,6 +71,7 @@
     // Nombre letra a letra
     const nameEl = $(".hero__name");
     nameEl.setAttribute("aria-label", D.name);
+    nameEl.classList.add("is-split");
     nameEl.innerHTML = [...D.name]
       .map((c, i) => (c === " " ? " " : `<span class="char ${animateName ? "" : "no-anim"}" aria-hidden="true" style="animation-delay:${0.3 + i * 0.04}s">${esc(c)}</span>`))
       .join("");
@@ -90,6 +91,7 @@
       `<div class="timeline__fill"></div>` +
       D.experience
         .map((e) => `<li class="timeline__item reveal">
+          <p class="timeline__period">${esc(t(e.period))}</p>
           <h3 class="timeline__role">${esc(t(e.role))}</h3>
           <p class="timeline__company">${esc(t(e.company))}</p>
           <p class="timeline__desc">${esc(t(e.description))}</p>
@@ -106,6 +108,7 @@
         return `<button class="filter ${on ? "is-active" : ""}" role="tab" aria-selected="${on}" data-cat="${esc(k)}">${esc(label)}</button>`;
       })
       .join("");
+    $("[data-filters]").hidden = cats.length < 2; // sin filtros si todos los proyectos son de la misma categoría
     $("[data-projects]").innerHTML = D.projects
       .map((p, i) => `<article class="project reveal ${p.featured ? "project--featured" : ""} ${activeCat && catKey(p) !== activeCat ? "is-hidden" : ""}" data-cat="${esc(catKey(p))}" style="--d:${(i % 2) * 0.1}s">
         <div class="project__top">
@@ -121,6 +124,11 @@
         ${chips(p.tags)}
       </article>`)
       .join("");
+
+    // Si un proyecto normal se queda solo en su fila, que ocupe todo el ancho
+    const normal = $$(".project:not(.project--featured):not(.is-hidden)");
+    $$(".project").forEach((p) => p.classList.remove("project--wide"));
+    if (normal.length % 2) normal[normal.length - 1].classList.add("project--wide");
 
     // Selector de idioma
     $$(".lang__btn").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === lang));
@@ -213,6 +221,9 @@
       p.classList.remove("is-entering");
       if (show) { p.classList.add("is-visible"); void p.offsetWidth; p.classList.add("is-entering"); }
     });
+    const normal = $$(".project:not(.project--featured):not(.is-hidden)");
+    $$(".project").forEach((p) => p.classList.remove("project--wide"));
+    if (normal.length % 2) normal[normal.length - 1].classList.add("project--wide");
   });
 
   /* ---------- Micro-interacciones con ratón ---------- */

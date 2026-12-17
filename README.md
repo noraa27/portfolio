@@ -9,8 +9,8 @@ portfolio/
 ├── index.html   → estructura de la página
 ├── styles.css   → diseño y animaciones
 ├── script.js    → lógica (pinta el contenido, animaciones, filtros)
-├── data.js      → TU CONTENIDO en español e inglés (lo único que tienes que editar)
-└── cv.pdf       → añade aquí tu CV (opcional)
+├── data.js      → el contenido
+└── cv.pdf       → CV (opcional)
 ```
 
 ## Personalizar

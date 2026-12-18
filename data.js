@@ -26,10 +26,10 @@ window.PORTFOLIO = {
       "I care about maintainable code: real tests, quality metrics in Sonar and clear architecture. Away from the keyboard, I travel as much as I can.",
     ],
   },
-  email: "tu.email@ejemplo.com",
+  email: "noraaa2706@gmail.com",
   links: {
-    github: "https://github.com/tu-usuario",
-    linkedin: "https://www.linkedin.com/in/tu-usuario",
+    github: "https://github.com/noraa27",
+    linkedin: "https://www.linkedin.com/in/nora-itafti-rivas/",
     cv: "cv.pdf", // o { es: "cv.pdf", en: "cv-en.pdf" } si tienes un CV en cada idioma
   },
 
